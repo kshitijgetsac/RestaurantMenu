@@ -1,2 +1,0 @@
-# RestaurantMenu
-Internship Project
